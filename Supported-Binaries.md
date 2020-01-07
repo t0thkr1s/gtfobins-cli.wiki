@@ -1,5 +1,5 @@
-- [ ] apt
+- [x] apt
 - [x] apt-get
-* aria2c
-* arp
-* ash
+- [x] aria2c
+- [x] arp
+- [x] ash
