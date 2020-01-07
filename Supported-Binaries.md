@@ -18,3 +18,12 @@
 - [x] crontab
 - [x] csh
 - [x] curl
+- [x] cut
+- [x] dash
+- [x] date
+- [x] dd
+- [x] diff
+- [x] dmesg
+- [x] dmsetup
+- [x] dnf
+- [x] docker
