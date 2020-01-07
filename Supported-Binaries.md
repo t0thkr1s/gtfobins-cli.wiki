@@ -3,3 +3,6 @@
 - [x] aria2c
 - [x] arp
 - [x] ash
+- [x] awk
+- [x] base64
+- [x] bash
