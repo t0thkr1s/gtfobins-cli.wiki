@@ -6,3 +6,12 @@
 - [x] awk
 - [x] base64
 - [x] bash
+- [x] bpftrace
+- [x] busybox
+- [x] cancel
+- [x] cat
+- [x] chmod
+- [x] chown
+- [x] cp
+- [x] cpan
+- [x] cpulimit
