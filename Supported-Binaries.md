@@ -15,3 +15,6 @@
 - [x] cp
 - [x] cpan
 - [x] cpulimit
+- [x] crontab
+- [x] csh
+- [x] curl
