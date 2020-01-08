@@ -28,3 +28,17 @@
 - [x] dnf
 - [x] docker
 - [x] dpkg
+- [x] easy_install
+- [x] ed
+- [x] emacs
+- [x] env
+- [x] expand
+- [x] expect
+- [x] facter
+- [x] file
+- [x] find
+- [x] finger
+- [x] flock
+- [x] fmt
+- [x] fold
+- [x] ftp
