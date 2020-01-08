@@ -27,3 +27,4 @@
 - [x] dmsetup
 - [x] dnf
 - [x] docker
+- [x] dpkg
