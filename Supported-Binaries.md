@@ -63,3 +63,17 @@
 - [x] logsave
 - [x] ltrace
 - [x] lua
+- [x] mail
+- [x] make
+- [x] man
+- [x] mawk
+- [x] more
+- [x] mount
+- [x] mtr
+- [x] mv
+- [x] mysql
+- [x] nano
+- [x] nawk
+- [x] nc
+- [x] nice
+- [x] nl
