@@ -42,3 +42,13 @@
 - [x] fmt
 - [x] fold
 - [x] ftp
+- [x] gawk
+- [x] gdb
+- [x] gimp
+- [x] git
+- [x] grep
+- [x] head
+- [x] iftop
+- [x] ionice
+- [x] ip
+- [x] irb
