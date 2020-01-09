@@ -52,3 +52,14 @@
 - [x] ionice
 - [x] ip
 - [x] irb
+- [x] jjs
+- [x] journalctl
+- [x] jq
+- [x] jrunscript
+- [x] ksh
+- [x] ld.so
+- [x] ldconfig
+- [x] less
+- [x] logsave
+- [x] ltrace
+- [x] lua
