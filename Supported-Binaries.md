@@ -77,3 +77,13 @@
 - [x] nc
 - [x] nice
 - [x] nl
+- [x] nmap
+- [x] node
+- [x] od
+- [x] openssl
+- [x] perl
+- [x] pg
+- [x] php
+- [x] pic
+- [x] pico
+- [x] pip
